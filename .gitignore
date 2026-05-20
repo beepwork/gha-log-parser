@@ -1,0 +1,9 @@
+.DS_Store
+.github-auth/
+.venv/
+.pylint-cache/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
