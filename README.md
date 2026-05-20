@@ -11,7 +11,7 @@ python3 -m pip install .
 For private repositories or higher rate limits, set a GitHub token:
 
 ```bash
-export GITHUB_TOKEN=ghp_your_token
+export GITHUB_TOKEN=<github-token>
 ```
 
 ## Usage
